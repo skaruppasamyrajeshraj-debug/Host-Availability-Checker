@@ -1,0 +1,85 @@
+Here is a simple **PRD (Product Requirements Document)** for your project:
+
+# Product Requirements Document (PRD)
+
+## Project Title
+
+Host Availability Checker Using Python
+
+## Project Overview
+
+The Host Availability Checker is a Python-based application designed to determine whether a host (website, server, or IP address) is reachable and available on a network. The system sends a ping request to the specified host and displays its status as Online or Offline.
+
+## Problem Statement
+
+Network administrators and users often need to verify whether a host is accessible. Manually checking connectivity can be time-consuming. This project automates the process and provides quick availability status.
+
+## Objectives
+
+* Check the availability of a host.
+* Verify network connectivity.
+* Display Online or Offline status.
+* Provide a simple and user-friendly interface.
+
+## Functional Requirements
+
+### Input
+
+* Hostname (e.g., google.com)
+* IP Address (e.g., 8.8.8.8)
+
+### Process
+
+1. Accept hostname or IP address from the user.
+2. Send a ping request to the target host.
+3. Analyze the response received.
+4. Determine whether the host is reachable.
+5. Display the result.
+
+### Output
+
+* "Host is Online" if the host responds.
+* "Host is Offline" if the host does not respond.
+
+## Non-Functional Requirements
+
+* Fast response time.
+* Lightweight application.
+* Cross-platform compatibility (Windows/Linux).
+* Easy to use and maintain.
+
+## Technologies Used
+
+*html
+*css
+*javascript
+
+## Sample Input and Output
+
+Input1:
+google.com
+
+Output1:
+google.com is Online
+
+Input2:
+192.168.1.100
+
+Output2:
+192.168.1.100 is Offline
+
+Input3:
+gooogle.com 
+
+Output3:
+gooogle.com is offline
+
+## Scope
+
+The project is intended for educational purposes, network monitoring, and basic connectivity testing.
+
+## Conclusion
+
+The Host Availability Checker is a simple and effective tool that helps users determine whether a host is reachable on a network. It provides quick results and demonstrates fundamental networking concepts using Python.
+
+You can submit this as a mini-project PRD for your Python project.

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Host Availability Checker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="wrapper">
+
+    <!-- Title -->
+    <div class="header">
+      <div class="icon">🌐</div>
+      <h1>Host Availability Checker</h1>
+      <p>Enter a hostname or IP address to check if it is Online or Offline</p>
+    </div>
+
+    <!-- Input -->
+    <div class="card">
+      <label for="hostInput">Hostname / IP Address</label>
+      <div class="input-row">
+        <input
+          type="text"
+          id="hostInput"
+          placeholder="e.g. google.com  or  8.8.8.8"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button id="checkBtn" onclick="checkHost()">Check</button>
+      </div>
+
+      <!-- Sample buttons -->
+      <div class="samples">
+        <span>Try:</span>
+        <button class="sample-btn" onclick="fill('google.com')">google.com</button>
+        <button class="sample-btn" onclick="fill('github.com')">github.com</button>
+        <button class="sample-btn" onclick="fill('gooogle.com')">gooogle.com</button>
+        <button class="sample-btn" onclick="fill('192.168.1.100')">192.168.1.100</button>
+      </div>
+    </div>
+
+    <!-- Result -->
+    <div id="resultCard" class="result-card hidden">
+      <div id="resultIcon"  class="result-icon"></div>
+      <div id="resultMsg"   class="result-msg"></div>
+      <div id="resultTime"  class="result-time"></div>
+    </div>
+
+    <!-- History -->
+    <div id="historyCard" class="card history-card hidden">
+      <div class="history-top">
+        <span class="history-title">History</span>
+        <button class="clear-btn" onclick="clearHistory()">Clear</button>
+      </div>
+      <ul id="historyList"></ul>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
